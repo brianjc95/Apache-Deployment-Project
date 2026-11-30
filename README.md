@@ -1,5 +1,3 @@
-# Apache-Deployment-Project
-
 # Apache Web Server Deployment & Secure File Upload Portal
 
 ## Project Overview
